@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>
+			CurrencyConverter
+		</title>
+	</head>
+	<body>
+		<hr>
+		<h1 style="text-align: center;">Currency Converter App</h1>
+		<hr>
+		
+		<br>
+		<p style="text-align: center;"><span th:text="${result}" style="color: red;font-size: 40px;"></span></p>
+		<br>
+		<br>
+		<form action="/currency/convert" method="get" style="display: flex; flex-direction: column; gap: 10px; justify-content: center;align-items: center;">
+			<!-- From -->
+			<label>From:</label>
+			<input type="text" name="from" required>
+			<!-- To -->
+			<label>To:</label>
+			<input type="text" name="to" required>
+			<!-- Amount -->
+			<label>Amount:</label>
+			<input type="number" name="amount" required>
+			
+			<button type="submit" value="Submit" style="width: 100px;">Submit</button>
+		</form>
+	</body>
+</html>
